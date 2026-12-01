@@ -15,6 +15,6 @@ Yi xue qi meng hui bian is an introductory medical compendium compiled by Zhai L
 | [讀者須知](NOTES.md)、[方法](METHODS.md)、[權利](RIGHTS.md) | 掌握來源、讀法與覆核範圍 |
 | [引用](CITATION.cff)、[檔案完整性清單](SHA256SUMS) | 引用並核對固定版本 |
 
-整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24731008](https://doi.org/10.5281/zenodo.24731008)。
+整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24733372](https://doi.org/10.5281/zenodo.24733372)。
 
 [館方目錄](https://catalog.princeton.edu/catalog/9939240113506421) · [館方 IIIF 分冊總目](https://figgy.princeton.edu/concern/scanned_resources/045766c4-a87b-494e-963a-ac1289433055/manifest)

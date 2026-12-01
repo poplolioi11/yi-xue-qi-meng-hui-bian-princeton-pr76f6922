@@ -10,7 +10,7 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "date-released": "2026-12-02",
   "repository-code": "https://github.com/poplolioi11/yi-xue-qi-meng-hui-bian-princeton-pr76f6922",
   "url": "https://github.com/poplolioi11/yi-xue-qi-meng-hui-bian-princeton-pr76f6922",
@@ -41,5 +41,5 @@
     "疾病分類",
     "Disease Classification"
   ],
-  "doi": "10.5281/zenodo.24731008"
+  "doi": "10.5281/zenodo.24733372"
 }

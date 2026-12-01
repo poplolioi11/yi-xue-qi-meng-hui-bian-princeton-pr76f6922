@@ -2,8 +2,8 @@
   "title": "醫學啓蒙彙編（普林斯頓大學東亞圖書館 TC83/3068）",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24731008",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733372",
+  "version": "0.1.1",
   "historical_author": "翟良（Zhai Liang）",
   "historical_editor": null,
   "publication_date": "2026-12-02",
@@ -214082,7 +214082,7 @@
             {
               "id": "L09",
               "kind": "annotation",
-              "text": "利腥穢木甚而制火不能平金肺金自盛故#「木」具未收筆，疑水",
+              "text": "利腥穢木甚而制火不能平金肺金自盛故",
               "marks": [
                 {
                   "after": 3,
@@ -214115,17 +214115,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 28,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「木」具未收筆，疑水。"
+                }
+              ]
             },
             {
               "id": "L10",
@@ -224793,7 +224790,7 @@
             {
               "id": "R03",
               "kind": "body",
-              "text": "食少消壅腫滿泄痢之病生焉此脾胃不可不#「少消壅」第二字似仍，待辨",
+              "text": "食少消壅腫滿泄痢之病生焉此脾胃不可不",
               "marks": [
                 {
                   "after": 12,
@@ -224850,17 +224847,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 32,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「少消壅」第二字似仍，待辨。"
+                }
+              ]
             },
             {
               "id": "R04",
@@ -227379,7 +227373,7 @@
             {
               "id": "R08",
               "kind": "body",
-              "text": "噫氣者噫曾中之氣而上升也皆因胃中有火#「曾」上下文疑胃，刻面形似曾",
+              "text": "噫氣者噫曾中之氣而上升也皆因胃中有火",
               "marks": [
                 {
                   "after": 3,
@@ -227412,17 +227406,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 33,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「曾」上下文疑胃，刻面形似曾。"
+                }
+              ]
             },
             {
               "id": "R09",
@@ -230552,7 +230543,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "陰不能施化陰失位陽伏其中傳化不偏而反#「偏」亦似便",
+              "text": "陰不能施化陰失位陽伏其中傳化不偏而反",
               "marks": [
                 {
                   "after": 1,
@@ -230593,17 +230584,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 25,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「偏」亦似便。"
+                }
+              ]
             },
             {
               "id": "L04",
@@ -238816,7 +238804,7 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "濕熱如盦麴相似宜利水爲先解毒次之亦有#『盦』印形如盦",
+              "text": "濕熱如盦麴相似宜利水爲先解毒次之亦有",
               "marks": [
                 {
                   "after": 2,
@@ -238849,17 +238837,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 26,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "『盦』印形如盦。"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -260747,7 +260732,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "虛弱不能多食兼之嘔吐下瀉泄而作也血虛眩#「下」夾中與前連筆，字位待查",
+              "text": "虛弱不能多食兼之嘔吐下瀉泄而作也血虛眩",
               "marks": [
                 {
                   "after": 2,
@@ -260780,17 +260765,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 34,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「下」夾中與前連筆，字位待查。"
+                }
+              ]
             },
             {
               "id": "L04",
@@ -275950,7 +275932,7 @@
             {
               "id": "L08",
               "kind": "body",
-              "text": "風者自舌下牙斷上腫赤口內作糞如湯熱牙#「糞」亦像異,蓋壅類小字",
+              "text": "風者自舌下牙斷上腫赤口內作糞如湯熱牙",
               "marks": [
                 {
                   "after": 2,
@@ -275975,17 +275957,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 31,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「糞」亦像異, 蓋壅類小字。"
+                }
+              ]
             },
             {
               "id": "L09",
@@ -286151,7 +286130,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "之法也故日治有緩急方有大小#「日」可能曰",
+              "text": "之法也故日治有緩急方有大小",
               "marks": [
                 {
                   "after": 3,
@@ -286200,17 +286179,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "red"
-                },
-                {
-                  "after": 20,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「日」可能曰。"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -302211,7 +302187,7 @@
             {
               "id": "R01",
               "kind": "body",
-              "text": "茱萸乾薑麻黃葫蘆巴蓽撥胡椒之屬以散#『蓽撥』兩字原刻糢糊",
+              "text": "茱萸乾薑麻黃葫蘆巴蓽撥胡椒之屬以散",
               "marks": [
                 {
                   "after": 15,
@@ -302220,17 +302196,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 28,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "『蓽撥』兩字原刻糢糊。"
+                }
+              ]
             },
             {
               "id": "R02",
@@ -315398,7 +315371,7 @@
             {
               "id": "L07",
               "kind": "verse",
-              "text": "生血潤燥英二門二地升歸并二仁更有紅#「英」疑二字衍合",
+              "text": "生血潤燥英二門二地升歸并二仁更有紅",
               "marks": [
                 {
                   "after": 0,
@@ -315423,17 +315396,14 @@
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 26,
-                  "kind": "source-stop",
-                  "form": "小字墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「英」疑二字衍合。"
+                }
+              ]
             },
             {
               "id": "L08",
