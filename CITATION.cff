@@ -1,0 +1,45 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫學啓蒙彙編（普林斯頓 TC83/3068，1666）轉錄 / Yi xue qi meng hui bian (Princeton TC83/3068, 1666): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/yi-xue-qi-meng-hui-bian-princeton-pr76f6922",
+  "url": "https://github.com/poplolioi11/yi-xue-qi-meng-hui-bian-princeton-pr76f6922",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "中醫史",
+    "History of Chinese Medicine",
+    "醫學教育",
+    "Medical Education",
+    "醫學入門",
+    "Medical Handbooks",
+    "清代",
+    "Qing Dynasty",
+    "診斷史",
+    "History of Diagnosis",
+    "婦科史",
+    "History of Gynecology",
+    "兒科史",
+    "History of Pediatrics",
+    "漢文",
+    "Literary Chinese",
+    "醫學啓蒙彙編",
+    "Yi xue qi meng hui bian",
+    "精神醫學史",
+    "History of Psychiatry",
+    "疾病分類",
+    "Disease Classification"
+  ],
+  "doi": "10.5281/zenodo.24731008"
+}
